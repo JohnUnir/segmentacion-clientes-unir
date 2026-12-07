@@ -1,0 +1,11 @@
+,PC1,PC2
+Age,0.11,0.19
+Income_model,0.48,0.04
+Children,-0.32,0.31
+Total_Spent,0.48,0.25
+Total_Purchases,0.46,0.27
+NumDealsPurchases,-0.09,0.64
+NumWebVisitsMonth,-0.37,0.32
+Recency,0.01,0.03
+Tenure_Days,0.01,0.46
+Campaigns_Accepted,0.25,-0.04

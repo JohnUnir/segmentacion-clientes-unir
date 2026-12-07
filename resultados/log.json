@@ -1,0 +1,15 @@
+{
+ "clientes": 2240,
+ "ids_repetidos": 0,
+ "filas_iguales_salvo_id": 182,
+ "ingresos_nulos": 24,
+ "ingresos_poco_plausibles": 1,
+ "edades_poco_plausibles": 3,
+ "limite_iqr_ingreso": 118350,
+ "ingresos_altos_conservados": 7,
+ "k": 4,
+ "varianza_pca": [
+  0.353,
+  0.166
+ ]
+}
